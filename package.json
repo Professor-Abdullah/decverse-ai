@@ -1,0 +1,21 @@
+{
+  "name": "decverse-ai-server",
+  "version": "1.0.0",
+  "description": "DECVERSE AI backend: One Decision. Multiple Universes.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/engine.test.js test/api.test.js && node test/smoke.js",
+    "test:live": "node test/live.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "zod": "^4.6.7"
+  }
+}
